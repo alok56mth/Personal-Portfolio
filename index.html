@@ -1,56 +1,82 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AlokDev. — Software Engineer & Full-Stack Developer</title>
-    <link rel="icon" type="image/png" href="/vdev.png" />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              background: '#0B0B0B',
-              textMain: '#EDEDED',
-              neon: '#21FF90',
-            },
-            fontFamily: {
-              sans: ['Inter', 'sans-serif'],
-              mono: ['Fira Code', 'monospace'],
-            },
-            boxShadow: {
-              'neon': '0 0 10px rgba(33, 255, 144, 0.5)',
-              'neon-strong': '0 0 20px rgba(33, 255, 144, 0.7)',
-            }
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alok Kumar — Software Engineer Portfolio</title>
+  <meta name="description"
+    content="Software Engineer focused on building scalable digital products with clean engineering and purposeful design. Expert in React, Node.js, and Full-Stack development." />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://alok-kumar-portfolio.vercel.app/" />
+  <meta property="og:title" content="Alok Kumar — Software Engineer Portfolio" />
+  <meta property="og:description"
+    content="Building scalable digital products with clean engineering and purposeful design." />
+  <meta property="og:image" content="/alokpic.png" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://alok-kumar-portfolio.vercel.app/" />
+  <meta property="twitter:title" content="Alok Kumar — Software Engineer Portfolio" />
+  <meta property="twitter:description"
+    content="Building scalable digital products with clean engineering and purposeful design." />
+  <meta property="twitter:image" content="/alokpic.png" />
+
+  <link rel="icon" type="image/png" href="/vdev.png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;700&family=Inter:wght@300;400;600;700&display=swap"
+    rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            background: '#0B0B0B',
+            textMain: '#EDEDED',
+            neon: '#21FF90',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['Fira Code', 'monospace'],
+          },
+          boxShadow: {
+            'neon': '0 0 10px rgba(33, 255, 144, 0.5)',
+            'neon-strong': '0 0 20px rgba(33, 255, 144, 0.7)',
           }
         }
       }
-    </script>
-    <style>
-      body {
-        background-color: #0B0B0B;
-        color: #EDEDED;
-        overflow-x: hidden;
-      }
-      /* Custom scrollbar */
-      ::-webkit-scrollbar {
-        width: 8px;
-      }
-      ::-webkit-scrollbar-track {
-        background: #0B0B0B;
-      }
-      ::-webkit-scrollbar-thumb {
-        background: #333;
-        border-radius: 4px;
-      }
-      ::-webkit-scrollbar-thumb:hover {
-        background: #21FF90;
-      }
-    </style>
+    }
+  </script>
+  <style>
+    body {
+      background-color: #0B0B0B;
+      color: #EDEDED;
+      overflow-x: hidden;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #0B0B0B;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #333;
+      border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #21FF90;
+    }
+  </style>
   <script type="importmap">
 {
   "imports": {
@@ -62,10 +88,12 @@
   }
 }
 </script>
-<link rel="stylesheet" href="/index.css">
+  <link rel="stylesheet" href="/index.css">
 </head>
-  <body>
-    <div id="root"></div>
+
+<body>
+  <div id="root"></div>
   <script type="module" src="/index.tsx"></script>
 </body>
+
 </html>

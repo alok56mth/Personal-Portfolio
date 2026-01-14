@@ -3,7 +3,7 @@
 A modern, high-performance developer portfolio featuring a futuristic dark theme, neon green accents, and a "hacker-style" aesthetic. Built to showcase projects, skills, and experience with smooth animations and a fully responsive design.
 
 # Overview
-<img width="1920" height="882" alt="rdme" src="https://github.com/user-attachments/assets/99ebf537-217a-48d1-bd30-a0d8bacb35b1" />
+![Portfolio Preview](/public/portfolioimg.png)
 
 
 
